@@ -1,0 +1,127 @@
+{
+ "conversation": "main",
+ "turn": 2,
+ "tools": true,
+ "recorded_as": 5,
+ "status": 200,
+ "headers": [
+  [
+   "Content-Type",
+   "text/event-stream; charset=utf-8"
+  ]
+ ],
+ "chunks": [
+  [
+   0.0,
+   "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-opus-5-5\",\"id\":\"msg_011ChfYHswdmRBGoFnbgUDqz\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1177,\"cache_read_input_tokens\":41308,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1177},\"output_tokens\":8,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null,\"context_management\":null}           }\n\n"
+  ],
+  [
+   0.179,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}      }\n\n"
+  ],
+  [
+   0.423,
+   "event: ping\ndata: {\"type\": \"ping\"}\n\n"
+  ],
+  [
+   0.423,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":50}       }\n\n"
+  ],
+  [
+   1.5,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":100}             }\n\n"
+  ],
+  [
+   2.983,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":100}     }\n\n"
+  ],
+  [
+   4.118,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":150}               }\n\n"
+  ],
+  [
+   5.366,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":100}               }\n\n"
+  ],
+  [
+   6.638,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":100}          }\n\n"
+  ],
+  [
+   7.796,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":150}           }\n\n"
+  ],
+  [
+   8.814,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":100}    }\n\n"
+  ],
+  [
+   10.048,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":50} }\n\n"
+  ],
+  [
+   11.38,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":200}}\n\n"
+  ],
+  [
+   12.423,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":50}          }\n\n"
+  ],
+  [
+   13.909,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":null}             }\n\n"
+  ],
+  [
+   13.91,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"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\"} }\n\n"
+  ],
+  [
+   13.91,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0               }\n\n"
+  ],
+  [
+   13.91,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_013fCnrTZtYCy6n8JphW4dq3\",\"name\":\"Edit\",\"input\":{},\"caller\":{\"type\":\"direct\"}}               }\n\n"
+  ],
+  [
+   15.271,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"input_json_delta\", \"partial_json\": \"{\\\"file_path\\\": \\\"{{CODE_DIR}}/billsplit/split.py\\\", \\\"old_string\\\": \\\"\\\\\\\"\\\\\\\"\\\\\\\"Splitting a restaurant bill. All amounts are in pence.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n\\\\nfrom dataclasses import dataclass, field\\\", \\\"new_string\\\": \\\"\\\\\\\"\\\\\\\"\\\\\\\"Splitting a restaurant bill. All amounts are in pence.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n\\\\nfrom dataclasses import dataclass, field\\\\nfrom fractions import Fraction\\\\nfrom math import floor\\\"}\"}}\n\n"
+  ],
+  [
+   15.271,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1 }\n\n"
+  ],
+  [
+   15.272,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":2,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_014cyavwEVoApiGvzo448tiB\",\"name\":\"Edit\",\"input\":{},\"caller\":{\"type\":\"direct\"}}}\n\n"
+  ],
+  [
+   18.58,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 2, \"delta\": {\"type\": \"input_json_delta\", \"partial_json\": \"{\\\"file_path\\\": \\\"{{CODE_DIR}}/billsplit/split.py\\\", \\\"old_string\\\": \\\"    \\\\\\\"\\\\\\\"\\\\\\\"What each person pays, in pence, following the rules in README.md.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n    raise NotImplementedError\\\", \\\"new_string\\\": \\\"    \\\\\\\"\\\\\\\"\\\\\\\"What each person pays, in pence, following the rules in README.md.\\\\\\\"\\\\\\\"\\\\\\\"\\\\n    exact = {person: Fraction(0) for person in bill.people}\\\\n\\\\n    # Items one person had are theirs; shared items go into a pot for the table.\\\\n    shared = Fraction(0)\\\\n    for item in bill.items:\\\\n        if len(item.shared_by) == 1:\\\\n            exact[item.shared_by[0]] += item.price\\\\n        else:\\\\n            shared += item.price\\\\n\\\\n    subtotal = sum(item.price for item in bill.items)\\\\n    service = subtotal * Fraction(str(bill.service_percent)) / 100\\\\n    for person in bill.people:\\\\n        exact[person] += (shared + service) / len(bill.people)\\\\n\\\\n    total = _round_half_up(subtotal + service)\\\\n    shares = {person: floor(amount) for person, amount in exact.items()}\\\\n    leftover = total - sum(shares.values())\\\\n    for person in bill.people[:leftover]:\\\\n        shares[person] += 1\\\\n    return shares\\\\n\\\\n\\\\ndef _round_half_up(amount: Fraction) -> int:\\\\n    return floor(amount + Fraction(1, 2))\\\"}\"}}\n\n"
+  ],
+  [
+   18.58,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":2       }\n\n"
+  ],
+  [
+   18.58,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":3,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01T4eD4v6QA1RJiTGGqZskyg\",\"name\":\"Bash\",\"input\":{},\"caller\":{\"type\":\"direct\"}} }\n\n"
+  ],
+  [
+   19.47,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 3, \"delta\": {\"type\": \"input_json_delta\", \"partial_json\": \"{\\\"command\\\": \\\"cd {{CODE_DIR}} && uv run pytest -q 2>&1 | tail -3 && uv run billsplit examples/dinner.txt\\\", \\\"description\\\": \\\"Run tests and example bill\\\"}\"}}\n\n"
+  ],
+  [
+   19.47,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":3            }\n\n"
+  ],
+  [
+   19.47,
+   "event: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1177,\"cache_read_input_tokens\":41308,\"output_tokens\":2179,\"output_tokens_details\":{\"thinking_tokens\":1301},\"iterations\":[{\"input_tokens\":2,\"output_tokens\":2179,\"cache_read_input_tokens\":41308,\"cache_creation_input_tokens\":1177,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1177},\"type\":\"message\"}]},\"context_management\":{\"applied_edits\":[]}   }\n\n"
+  ],
+  [
+   19.47,
+   "event: message_stop\ndata: {\"type\":\"message_stop\"   }\n\n"
+  ]
+ ]
+}

@@ -1,0 +1,6 @@
+people: Ann, Ben
+birthday: Ann
+service: 10%
+
+Steak     30.00  Ann
+Coffee     3.00  Ben

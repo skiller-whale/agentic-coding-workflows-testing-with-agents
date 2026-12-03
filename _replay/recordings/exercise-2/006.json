@@ -1,0 +1,59 @@
+{
+ "conversation": "main",
+ "turn": 5,
+ "tools": true,
+ "recorded_as": 8,
+ "status": 200,
+ "headers": [
+  [
+   "Content-Type",
+   "text/event-stream; charset=utf-8"
+  ]
+ ],
+ "chunks": [
+  [
+   0.0,
+   "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-opus-5-5\",\"id\":\"msg_011ChfdZk9qzrciE2M3Nom5V\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1681,\"cache_read_input_tokens\":51307,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1681},\"output_tokens\":3,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null,\"context_management\":null}             }\n\n"
+  ],
+  [
+   0.265,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}            }\n\n"
+  ],
+  [
+   0.371,
+   "event: ping\ndata: {\"type\": \"ping\"}\n\n"
+  ],
+  [
+   0.371,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":null}             }\n\n"
+  ],
+  [
+   0.371,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"CAQSywYKEAgUGAI4AUIIdGhpbmtpbmcSDK5Rnl2G7OvBRqQDnhoMF2O3kyZBNd3fjiVnIjDPJKzaqAfHZtOSmlAaocrLY5R4sBkYJnIxj/fRug62JoeLQyYXPuvH+xD7IS76c6wq6AXp88KgBIms1HbFdutePszF9GwuEKAr72g+LNtvXX1w+/LPAnt1XObHRMNOue+W23phjRwkYP3mcqCopbKvTrzn3Y/3pi5CjPY2XGSwCk2ET3eHc4gTBDCk4jRhsB8NDlJPQjjPHuWcRPgm+lYVSbe4HtpnjHs+X7Kl6kUrpd3lxfFuFqXT+rwxl5BBvjazM5h+2YWEN9yUVWEQ54pdkY7U9PNGEeusBnhAzocfUTb06w+qxYWBlQFs4qdH7ZD4kBk8GULrAYKT7IKLoDk+WiT7odehiOuSNgajhZUEAdegb1B2qJ+lPCM4g0lZOLveMekCGVx15rQ5Zk0SZ/X1kzqYftT4Pat7IT/mZODtx5Lo5G5ubN3HEnpRMU3df6QB+TN0lTpKAQW4Ll31SoL9tlIMQGkkovqluOc6xbrApQaAHLhnJyyCqKptpwU9ethB7IWJW3hdrkHYXm8rbBNQ2ZuTU76yEe44amZoVtBfc5oPHzBCP6hVGy+uiNlPEENpA93N44bkMSoPGO9BqbygDbgyO7rGCb4AE89gtHlfrrb1y1MJiVXVMJ9cSkGU4Iuln+mWihCzErR4UVvjiCqjqHwHBcNSWVUYMrz4BXojNy0XyQXXf+YQhjL9sqTxN41sCG5COP30c4lWGQB7+be7BpIeLh8F7QMvFQFlV6VvPTgStz1T+qpMqyv36/9WE/L8YXNW9HA/jjGqIYl1KBiWNHC76BMrwRFqRx2n6RI13/Yr/7uWZTbktOM6bSsrgGY9n8biPpJ4K2hJePtpbosdpC69hB1yvjl3/jYTfRh2m3k03yfGnNhs990Ffe27mYRXBycryGEoydkKO2ZyLB/+fnywyIPS+Uf7EiLAs3X3nvt18r2oUNpMh+ajsaPAmH3bkYErW2+7S1zp1KVr4PeN33J9hcY0qdtKMQ43Av3SjymRXgceEn12FYp6JJqFeL/bBaUscwQ4oG9/FHw8GuxVpPrpNc3yZbIzQkAYAQ==\"}}\n\n"
+  ],
+  [
+   0.371,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0            }\n\n"
+  ],
+  [
+   0.371,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01FjQmdaZoMBuiCEh1cZNCRE\",\"name\":\"Bash\",\"input\":{},\"caller\":{\"type\":\"direct\"}}}\n\n"
+  ],
+  [
+   2.379,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"input_json_delta\", \"partial_json\": \"{\\\"command\\\": \\\"cd {{CODE_DIR}} && printf 'people: Ann, Ben, Cat\\\\\\\\nbirthday: Ann\\\\\\\\nCake 10.00 everyone\\\\\\\\n' > /tmp/b.txt && uv run billsplit /tmp/b.txt; printf 'people: Ann, Ben\\\\\\\\nbirthday: ann\\\\\\\\nCake 10.00 everyone\\\\\\\\n' > /tmp/c.txt && uv run billsplit /tmp/c.txt\\\", \\\"description\\\": \\\"Check edge cases of the birthday split\\\"}\"}}\n\n"
+  ],
+  [
+   2.379,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1           }\n\n"
+  ],
+  [
+   2.384,
+   "event: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1681,\"cache_read_input_tokens\":51307,\"output_tokens\":350,\"output_tokens_details\":{\"thinking_tokens\":23},\"iterations\":[{\"input_tokens\":2,\"output_tokens\":350,\"cache_read_input_tokens\":51307,\"cache_creation_input_tokens\":1681,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1681},\"type\":\"message\"}]},\"context_management\":{\"applied_edits\":[]} }\n\n"
+  ],
+  [
+   2.384,
+   "event: message_stop\ndata: {\"type\":\"message_stop\"          }\n\n"
+  ]
+ ]
+}

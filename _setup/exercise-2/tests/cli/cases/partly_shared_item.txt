@@ -1,0 +1,4 @@
+people: Ann, Ben, Cat
+
+Wine     30.00  Ann, Cat
+Coffee    3.00  Ben

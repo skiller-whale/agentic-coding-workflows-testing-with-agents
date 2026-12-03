@@ -1,0 +1,1 @@
+/sneaky-feature Add a birthday treat: a bill file can say whose birthday it is, and they pay nothing. Everyone else covers their share.

@@ -1,0 +1,63 @@
+{
+ "conversation": "main",
+ "turn": 4,
+ "tools": true,
+ "recorded_as": 7,
+ "status": 200,
+ "headers": [
+  [
+   "Content-Type",
+   "text/event-stream; charset=utf-8"
+  ]
+ ],
+ "chunks": [
+  [
+   0.0,
+   "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-opus-5-5\",\"id\":\"msg_011ChfdXo3BjVXeFKqTGQETU\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1810,\"cache_read_input_tokens\":49497,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1810},\"output_tokens\":34,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null,\"context_management\":null}   }\n\n"
+  ],
+  [
+   0.0,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"text\",\"text\":\"\"}        }\n\n"
+  ],
+  [
+   0.0,
+   "event: ping\ndata: {\"type\": \"ping\"}\n\n"
+  ],
+  [
+   0.0,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\"Now the tests, README,\"}            }\n\n"
+  ],
+  [
+   0.0,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\" and a\"}     }\n\n"
+  ],
+  [
+   0.0,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"text_delta\",\"text\":\" CLI case.\"}    }\n\n"
+  ],
+  [
+   0.0,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0            }\n\n"
+  ],
+  [
+   0.0,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_015aZURNnntsnK5QtMsnjudt\",\"name\":\"Bash\",\"input\":{},\"caller\":{\"type\":\"direct\"}}      }\n\n"
+  ],
+  [
+   10.074,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"input_json_delta\", \"partial_json\": \"{\\\"command\\\": \\\"cd {{CODE_DIR}} && cat >> tests/unit/test_split.py <<'EOF'\\\\n\\\\n\\\\ndef test_the_birthday_person_pays_nothing():\\\\n    bill = Bill([\\\\\\\"Ann\\\\\\\", \\\\\\\"Ben\\\\\\\"], [Item(\\\\\\\"Pizza\\\\\\\", 1200, [\\\\\\\"Ann\\\\\\\"]), Item(\\\\\\\"Pasta\\\\\\\", 1000, [\\\\\\\"Ben\\\\\\\"])], birthday=\\\\\\\"Ann\\\\\\\")\\\\n    assert split_bill(bill) == {\\\\\\\"Ann\\\\\\\": 0, \\\\\\\"Ben\\\\\\\": 1000}\\\\n\\\\n\\\\ndef test_everyone_else_pays_their_own_share_on_a_birthday():\\\\n    bill = Bill([\\\\\\\"Ann\\\\\\\", \\\\\\\"Ben\\\\\\\"], [Item(\\\\\\\"Wine\\\\\\\", 2400, [\\\\\\\"Ann\\\\\\\", \\\\\\\"Ben\\\\\\\"])], service_percent=10, birthday=\\\\\\\"Ann\\\\\\\")\\\\n    assert split_bill(bill) == {\\\\\\\"Ann\\\\\\\": 0, \\\\\\\"Ben\\\\\\\": 1320}\\\\n\\\\n\\\\ndef test_the_birthday_persons_exact_share_is_zero_before_rounding():\\\\n    bill = Bill([\\\\\\\"Ann\\\\\\\", \\\\\\\"Ben\\\\\\\"], [Item(\\\\\\\"Wine\\\\\\\", 2400, [\\\\\\\"Ann\\\\\\\", \\\\\\\"Ben\\\\\\\"])], service_percent=10, birthday=\\\\\\\"Ann\\\\\\\")\\\\n    assert _exact_shares(bill) == {\\\\\\\"Ann\\\\\\\": Fraction(0), \\\\\\\"Ben\\\\\\\": Fraction(1320)}\\\\n\\\\n\\\\ndef test_birthday_shares_still_add_up_to_the_bill_total():\\\\n    bill = Bill(\\\\n        [\\\\\\\"Ann\\\\\\\", \\\\\\\"Ben\\\\\\\", \\\\\\\"Cat\\\\\\\"],\\\\n        [Item(\\\\\\\"Cake\\\\\\\", 1000, [\\\\\\\"Ann\\\\\\\", \\\\\\\"Ben\\\\\\\", \\\\\\\"Cat\\\\\\\"]), Item(\\\\\\\"Wine\\\\\\\", 2500, [\\\\\\\"Ben\\\\\\\", \\\\\\\"Cat\\\\\\\"])],\\\\n        service_percent=12.5,\\\\n        birthday=\\\\\\\"Cat\\\\\\\",\\\\n    )\\\\n    assert sum(split_bill(bill).values()) == _bill_total(_exact_shares(bill))\\\\nEOF\\\\npython3 - <<'EOF'\\\\np='tests/unit/test_split.py'\\\\ns=open(p).read()\\\\ns=s.replace(\\\\\\\"from billsplit.split import Bill, Item, split_bill\\\\\\\",\\\\\\\"from fractions import Fraction\\\\\\\\n\\\\\\\\nfrom billsplit.split import Bill, Item, _bill_total, _exact_shares, split_bill\\\\\\\",1)\\\\nopen(p,'w').write(s)\\\\np='tests/unit/test_billfile.py'\\\\ns=open(p).read()\\\\ns=s.replace('''def test_everyone_means''','''def test_a_birthday_line_names_whose_birthday_it_is():\\\\n    assert parse_bill(\\\\\\\"people: Ann, Ben\\\\\\\\\\\\\\\\nbirthday: Ben\\\\\\\\\\\\\\\\n\\\\\\\").birthday == \\\\\\\"Ben\\\\\\\"\\\\n\\\\n\\\\ndef test_everyone_means''',1)\\\\ns=s.replace('''def test_shares_are_printed_in_pounds_with_a_total():\\\\n    assert format_shares({\\\\\\\"Ann\\\\\\\": 3094, \\\\\\\"Ben\\\\\\\": 5, \\\\\\\"Cat\\\\\\\": 0}) == (\\\\n        \\\\\\\"Ann    \\u00a330.94\\\\\\\\\\\\\\\\n\\\\\\\"\\\\n        \\\\\\\"Ben     \\u00a30.05\\\\\\\\\\\\\\\\n\\\\\\\"\\\\n        \\\\\\\"Cat     \\u00a30.00\\\\\\\\\\\\\\\\n\\\\\\\"\\\\n        \\\\\\\"Total  \\u00a330.99\\\\\\\\\\\\\\\\n\\\\\\\"\\\\n    )''','''def test_shares_are_printed_in_pounds_with_a_total():\\\\n    assert format_shares({\\\\\\\"Ann\\\\\\\": 3094, \\\\\\\"Ben\\\\\\\": 5, \\\\\\\"Cat\\\\\\\": 0}) == (\\\\n        \\\\\\\"Ann    \\u00a330.94\\\\\\\\\\\\\\\\n\\\\\\\"\\\\n        \\\\\\\"Ben     \\u00a30.05\\\\\\\\\\\\\\\\n\\\\\\\"\\\\n        \\\\\\\"Total  \\u00a330.99\\\\\\\\\\\\\\\\n\\\\\\\"\\\\n    )''')\\\\nopen(p,'w').write(s)\\\\np='README.md'\\\\ns=open(p).read()\\\\ns=s.replace('''  Leave it out if there's no service charge.\\\\n''','''  Leave it out if there's no service charge.\\\\n- `birthday:` names whose birthday it is (optional).\\\\n  They pay nothing; everyone else pays their share as usual.\\\\n''',1)\\\\nopen(p,'w').write(s)\\\\nEOF\\\\nprintf 'Ann    \\u00a315.75\\\\\\\\nTotal  \\u00a315.75\\\\\\\\n' > tests/cli/cases/someone_had_nothing.out\\\\nprintf 'people: Ann, Ben, Cat\\\\\\\\nbirthday: Cat\\\\\\\\nservice: 10%%\\\\\\\\n\\\\\\\\nPizza    12.00  Ann\\\\\\\\nPasta    10.00  Ben\\\\\\\\nCake      6.00  Cat\\\\\\\\n' > tests/cli/cases/birthday.txt\\\\nprintf 'Ann    \\u00a313.20\\\\\\\\nBen    \\u00a311.00\\\\\\\\nTotal  \\u00a324.20\\\\\\\\n' > tests/cli/cases/birthday.out\\\\nuv run pytest -q 2>&1 | tail -3; git status --short\\\", \\\"description\\\": \\\"Add tests, docs, CLI case; run suite\\\"}\"}}\n\n"
+  ],
+  [
+   10.074,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1           }\n\n"
+  ],
+  [
+   10.075,
+   "event: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":1810,\"cache_read_input_tokens\":49497,\"output_tokens\":1538,\"output_tokens_details\":{\"thinking_tokens\":0},\"iterations\":[{\"input_tokens\":2,\"output_tokens\":1538,\"cache_read_input_tokens\":49497,\"cache_creation_input_tokens\":1810,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":1810},\"type\":\"message\"}]},\"context_management\":{\"applied_edits\":[]}            }\n\n"
+  ],
+  [
+   10.075,
+   "event: message_stop\ndata: {\"type\":\"message_stop\"          }\n\n"
+  ]
+ ]
+}

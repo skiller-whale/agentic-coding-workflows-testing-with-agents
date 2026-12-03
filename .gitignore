@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# raw recordings hold full request bodies; only prepared recordings are committed
+_replay/raw/
+# written by the hosted environment
+attendance_id
+.chat_history/
+.curriculumconfig

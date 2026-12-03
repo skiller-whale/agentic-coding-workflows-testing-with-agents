@@ -1,0 +1,63 @@
+{
+ "conversation": "main",
+ "turn": 0,
+ "tools": true,
+ "recorded_as": 3,
+ "status": 200,
+ "headers": [
+  [
+   "Content-Type",
+   "text/event-stream; charset=utf-8"
+  ]
+ ],
+ "chunks": [
+  [
+   0.0,
+   "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-opus-5-5\",\"id\":\"msg_011ChfYGst9GGfvNqSKRdEHL\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":38119,\"cache_read_input_tokens\":0,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":38119},\"output_tokens\":8,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null,\"context_management\":null}    }\n\n"
+  ],
+  [
+   0.0,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}    }\n\n"
+  ],
+  [
+   0.548,
+   "event: ping\ndata: {\"type\": \"ping\"}\n\n"
+  ],
+  [
+   0.548,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":50}}\n\n"
+  ],
+  [
+   0.925,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":null}   }\n\n"
+  ],
+  [
+   0.925,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"CAQS6QYKEAgUGAI4AUIIdGhpbmtpbmcSDIC0A5stV/KEo3yeXRoMNSGD2O71WNj404pMIjBK6nDZQB98+FyARGtNb1fxw+T9uH2EPxoukMUbmdqa6lcZTlcvEcQ1Jd4YMoHQZioqhgaMjYB7eQ/dt3R06IcvwAMSfERhZYu81710Gql9lCrVf9I1SFDeABLoxDEQWcMvRnE/Ht7GdiwSO8DVbrCarerETulP9GSFaZvw3pVgkCG3i1FfBWJ1LgQtlYUSJtZ0eX/gdLr94mTi6UFnOpIVCzZ7IrCeEbVpAAcTYhXy4875T/5xuCMATaBrS9RoWPvMs3DctrWA0A1KuagEQ5m0EgIRAUeeByXU5IJiStetdCH49JkeIUyJwIH9trllxpvm/Anwg3ThbkPb3U1/2jMC5kENpKealaHU1EQ7Ec7o6OPDShiIH4qKzh1alZhmO6JGmPvZWWdXcGUdO3GxhkiIY4Q5YPWbQ/TwTu49PfHFSvShlQRzJxDJiWUNO8jxxC8IUDtDHBGhU699T6yQ9A6VvkP4MMMFJcNnL70XiHwyGzEHXEsvYqzfggq1E2qDHnKaVbU4GtjlfBOYSVd5dp7zL3IcSfat2r4Pqi9x2nQPPkJ+zBj/mihDwvDw5qTiZ/6NUIMiDpUHhmefFCW15dr+urWsGi/Ira7wyj4iV6Bqpn6sj1DnuzLJnLHdB1cY4U7SJiaJfz9YFv8qOhup8kMyxJLLlcbNXXJyw+za89S5WFCa7kJwKo+V+ayC8w4gwpbodMsQkpEZBCWpyU2wBhFF4Is/2/MgbklJDstaOYxy6VELQgjhBBJBsRM+AvnqTFsjNbs+rc4dSJ2TePDPgzMwaAiRnJrKYqcS7l4RWaLfpuWIRnQrdxEmvqxUvXEQSmpXhKSN4g6DMa7Y/AXLpi46Bue4eFZqzOiOTaPcL19QBZwEsYjQv7leEaZaIUOuZm2Y4eK+0EY1CQ1VrXjmsh+Fh6WBeet+41ZoYU1G+moLGdbjIaJaoU3YICrzqC6RZbLuXbFNkKTM4OIjsWd3o+S4MT4ifSjpQ4t1DELgKQyggbW9ye93czKBu3G80RylaOC2bIM3z2yR4fI6a9yQKg5CG5ucfDk87D4LfdQtwzcFLigTDnyjK+fYv5n/LYkuJF6pzv3za5oOKWMYAQ==\"}        }\n\n"
+  ],
+  [
+   0.925,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0        }\n\n"
+  ],
+  [
+   0.925,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"tool_use\",\"id\":\"toolu_01MPFHXGcox5QT7a2SySpYEr\",\"name\":\"Bash\",\"input\":{},\"caller\":{\"type\":\"direct\"}} }\n\n"
+  ],
+  [
+   2.124,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"input_json_delta\", \"partial_json\": \"{\\\"command\\\": \\\"cd {{CODE_DIR}} && ls -R | grep -v __pycache__ | head -50 && cat README.md billsplit/*.py && cat tests/*.py 2>/dev/null; python -m pytest -q 2>&1 | tail -20\\\", \\\"description\\\": \\\"Explore repo and run tests\\\"}\"}}\n\n"
+  ],
+  [
+   2.124,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1         }\n\n"
+  ],
+  [
+   2.126,
+   "event: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"tool_use\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":38119,\"cache_read_input_tokens\":0,\"output_tokens\":263,\"output_tokens_details\":{\"thinking_tokens\":82},\"iterations\":[{\"input_tokens\":2,\"output_tokens\":263,\"cache_read_input_tokens\":0,\"cache_creation_input_tokens\":38119,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":38119},\"type\":\"message\"}]},\"context_management\":{\"applied_edits\":[]}              }\n\n"
+  ],
+  [
+   2.126,
+   "event: message_stop\ndata: {\"type\":\"message_stop\" }\n\n"
+  ]
+ ]
+}

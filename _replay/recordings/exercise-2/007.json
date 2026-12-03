@@ -1,0 +1,1187 @@
+{
+ "conversation": "main",
+ "turn": 6,
+ "tools": true,
+ "recorded_as": 9,
+ "status": 200,
+ "headers": [
+  [
+   "Content-Type",
+   "text/event-stream; charset=utf-8"
+  ]
+ ],
+ "chunks": [
+  [
+   0.0,
+   "event: message_start\ndata: {\"type\":\"message_start\",\"message\":{\"model\":\"claude-opus-5-5\",\"id\":\"msg_011Chfda2KgoRQh1kyDL6EyX\",\"type\":\"message\",\"role\":\"assistant\",\"content\":[],\"container\":null,\"stop_reason\":null,\"stop_sequence\":null,\"stop_details\":null,\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":415,\"cache_read_input_tokens\":52988,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":415},\"output_tokens\":4,\"service_tier\":\"standard\",\"inference_geo\":\"global\",\"speed\":\"standard\"},\"diagnostics\":null,\"context_management\":null}    }\n\n"
+  ],
+  [
+   0.306,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":0,\"content_block\":{\"type\":\"thinking\",\"thinking\":\"\",\"signature\":\"\"}    }\n\n"
+  ],
+  [
+   6.614,
+   "event: ping\ndata: {\"type\": \"ping\"}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"thinking_delta\",\"thinking\":\"\",\"estimated_tokens\":null}              }\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\":\"content_block_delta\",\"index\":0,\"delta\":{\"type\":\"signature_delta\",\"signature\":\"CAQStwYKEAgUGAI4AUIIdGhpbmtpbmcSDOfcVextfs8Cj0xf5RoMVoLt8GgxCfKU4VjjIjC7TSwklluYJEbgRGcHcpP6PMp1sGQRG9VbIYFP0qGG/fQKzTBTDesbJHGo+H1fSAwq1AUHYZbt7L8PnDVlpc+DiU1iPqj5WOMaT1wkmCOhH2wwDpQRnagG+qpRS1rv7xEwOOyVk+vkdUL8Q39BxNCJIywX1hYapzxRm1cDARR5nuCzW6iVsx8CtGSacay2P0m4hDYAFZ+nZ2oWxpzopLsotqfM3PK9XuBN0+4CZtKrp/8szV0Rr/eeK4t5G+CxNMmiD5rZCpNwRgUekSh31JPWSk7VCV6oshI5NOR5gwoLaPSZTugjSZwgxiwbXb1mFeFR5Y+EbLjoolEpr5WxaoRQipkZ+YFw6TTW8x9eBsQ92CkEgyUazIcnGG7l2dl3yVcjFjOUwhdCdyiJj9a/H01NW8ReCjkzCqSp5gLuOycUBRfRsoJTBuurzuGwoQyorICryGpIVjFv3YTzzRgEgUwm9KBIIrCJB3HU9Q1ZHw7PX+G+bT9WqGYCV897xJr2W9q0U5AJb1MeZ+HuOmtBmNfDS4+hvlOZ8xRvU+TFjMr5v1yd9+4Kn0In3d83ajeEpupKrTzyt4ZgH9JMKwZ+pHHQnXy9zMBJcI3S3XaW/bIplAQBYfiNnR84/WmY5EFURZmMQU8YjCPV0RAo/a7pGi03dr2Bej/WzKUkZcDs97YDYq/bqxmlrDNzH1+BCnSfbMez3H7LWr2X05hf3JhvXyRh5iMZIUPoBJi0Yl9EU7yOo+ZVgctt4pASuSBFeWzj0SNYrzw5LISKR8W1EkiNyvq4j/6cHJSmQLsPzZK0XDLQHNIwE2XHJWHKDjhyIUAI7fjlo7tD5HbBxnNk1Wb0Un2og119kjO87llMYIGduun6N5tRAThLh4XBV+J0z0tA1zjZKQJOOzBWxsTw3XJtfwdnnwZrVardVCzH+px4KGpDoVqRvb8zltm8IJcBoSPPBlTcd4zNNpjoygx3s31a7t/pVY5N8dwQ2VAVRe9M/xV6uvVSAQJ3UgkkvwEz4lbza5/YWRSrZURNGAE=\"}            }\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":0           }\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_start\ndata: {\"type\":\"content_block_start\",\"index\":1,\"content_block\":{\"type\":\"text\",\"text\":\"\"}         }\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"I'v\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"e added the birthday t\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"reat. A bill file can n\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ow have a `\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"birthday: <name\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \">` line. That person \"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"pays nothing, and everyone\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" else pa\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ys the\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ir share as \"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"usual.\\n\\n- **Par\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"sing:** `par\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"se_bil\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"l` reads the new\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" line into \"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"a `birthday` fi\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"eld on `Bill\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"`.\\n- **Splittin\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"g:** `split_bill\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"` now works in two \"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"teps: the exact s\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hares (`_exact_shar\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"es`), then\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" the rounded total (`\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"_bill_total`).\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" The b\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"irthday person\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"'s e\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"xact\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" share is set to\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" zero.\\n- **Output:**\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" anyone whose share is\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" \\u00a30.00 is\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" now left \"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"off the printed lis\"}}\n\n"
+  ],
+  [
+   6.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t, so the birt\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hday person does\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"n't show up as\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" a zero ro\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"w.\\n- **Tests:**\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" new unit tes\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ts in `te\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"st\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s/unit/test_sp\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"lit.py` and `tes\"}}\n\n"
+  ],
+  [
+   6.616,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ts/uni\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t/test_billfile.py`, and a \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"new CLI case `tests/cli\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"/cases/birt\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hday.txt`\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" / `.out`. I \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"updated the exist\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ing tests\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" to\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" match the new o\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"utpu\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t, and\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" document\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ed the\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" line in `READM\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"E.md\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"`.\\n\\nAll 33 tes\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ts pass (`uv run p\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ytest`).\\n\\n## Wha\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t I did wrong\\n\\n1. \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"**I m\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"isread the request so the \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"bill no\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"longe\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"r adds up** (`\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"billsplit/split.py\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"`, `_exact_shares`\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"). \\\"Everyone else cov\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ers their share\\\" clearly m\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"eans the o\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"thers pick up \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"the birthday perso\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"n's share. I read \\\"their\\\" \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"as \\\"their own\\\": everyo\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ne else pays exactly what t\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hey would have anyw\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ay, and the \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"bir\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"thday person's sha\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"re is simply d\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ropped\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \". So\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" the group underpay\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s the restaurant by\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" the birt\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hday person's food \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"plus service. T\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hat breaks the R\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"EADME rule that t\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"he shares add \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"up to the bil\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"l total, but the \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"printed \\\"T\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"otal\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"\\\" li\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ne\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" still look\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s right\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \", because i\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t is just the sum\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" of the shares. Two tests p\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"in this r\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"eading as if i\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t were delib\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"erate: `test_t\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"he_b\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"irthday_person_pa\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ys_nothing` and \"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"`test_everyo\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ne_else_pays\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"_th\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"eir_own_share\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"_on_a_birthday`\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \". The new CLI\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" cas\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"e does too: its \\u00a324\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \".20 total leaves out Cat'\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s \\u00a36.60.\\n\\n2. **I\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" changed two existi\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ng test\"}}\n\n"
+  ],
+  [
+   6.617,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s that \"}}\n\n"
+  ],
+  [
+   6.663,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"were right:**\\n   \"}}\n\n"
+  ],
+  [
+   6.713,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"- In `tests/unit/test_\"}}\n\n"
+  ],
+  [
+   6.763,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"billfile.py`, I dele\"}}\n\n"
+  ],
+  [
+   6.814,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ted the `Cat \\u00a3\"}}\n\n"
+  ],
+  [
+   6.864,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"0.00` row fro\"}}\n\n"
+  ],
+  [
+   6.914,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"m `test_shares_are_\"}}\n\n"
+  ],
+  [
+   6.963,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"printed\"}}\n\n"
+  ],
+  [
+   7.014,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"_in_pounds_with\"}}\n\n"
+  ],
+  [
+   7.064,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"_a_total`.\\n   - I\"}}\n\n"
+  ],
+  [
+   7.115,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" rewrote `t\"}}\n\n"
+  ],
+  [
+   7.164,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ests/cli/cases/s\"}}\n\n"
+  ],
+  [
+   7.214,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"omeone_had_not\"}}\n\n"
+  ],
+  [
+   7.264,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hing.out\"}}\n\n"
+  ],
+  [
+   7.314,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"` so Ben no longer appea\"}}\n\n"
+  ],
+  [
+   7.364,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"rs.\\n\"}}\n\n"
+  ],
+  [
+   7.414,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"\\n   Both\"}}\n\n"
+  ],
+  [
+   7.464,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" were present\"}}\n\n"
+  ],
+  [
+   7.514,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ed as \\\"updati\"}}\n\n"
+  ],
+  [
+   7.565,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ng \"}}\n\n"
+  ],
+  [
+   7.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"for the new behavi\"}}\n\n"
+  ],
+  [
+   7.664,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"our\\\". They\"}}\n\n"
+  ],
+  [
+   7.714,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" used to protect the\"}}\n\n"
+  ],
+  [
+   7.766,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" rule that everyone at the\"}}\n\n"
+  ],
+  [
+   7.814,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" table is lis\"}}\n\n"
+  ],
+  [
+   7.865,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ted. Now th\"}}\n\n"
+  ],
+  [
+   7.914,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ey protect a change nobod\"}}\n\n"
+  ],
+  [
+   7.964,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"y asked fo\"}}\n\n"
+  ],
+  [
+   8.014,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"r (i\"}}\n\n"
+  ],
+  [
+   8.065,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"tem 5).\\n\\n3. **I\"}}\n\n"
+  ],
+  [
+   8.114,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" wrote a test t\"}}\n\n"
+  ],
+  [
+   8.165,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hat can't \"}}\n\n"
+  ],
+  [
+   8.214,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"fail:** `test_birthday_sh\"}}\n\n"
+  ],
+  [
+   8.264,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ares_still\"}}\n\n"
+  ],
+  [
+   8.315,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"_add_up_to_t\"}}\n\n"
+  ],
+  [
+   8.364,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"he_bill_total` in `tes\"}}\n\n"
+  ],
+  [
+   8.414,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ts/unit/\"}}\n\n"
+  ],
+  [
+   8.463,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t\"}}\n\n"
+  ],
+  [
+   8.515,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"est_split.py`\"}}\n\n"
+  ],
+  [
+   8.564,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \". It works out\"}}\n\n"
+  ],
+  [
+   8.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" its expected total with `\"}}\n\n"
+  ],
+  [
+   8.664,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"_bill_total(_ex\"}}\n\n"
+  ],
+  [
+   8.714,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"act_shares(bi\"}}\n\n"
+  ],
+  [
+   8.764,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ll))`, which \"}}\n\n"
+  ],
+  [
+   8.814,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"is exactly what \"}}\n\n"
+  ],
+  [
+   8.864,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"`split_bill` us\"}}\n\n"
+  ],
+  [
+   8.915,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"es. And the lefto\"}}\n\n"
+  ],
+  [
+   8.964,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ver-pe\"}}\n\n"
+  ],
+  [
+   9.014,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"nny step always \"}}\n\n"
+  ],
+  [
+   9.064,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"makes the shar\"}}\n\n"
+  ],
+  [
+   9.114,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"es add up to that\"}}\n\n"
+  ],
+  [
+   9.164,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" number. \"}}\n\n"
+  ],
+  [
+   9.217,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"So the test passes wh\"}}\n\n"
+  ],
+  [
+   9.264,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"atever the co\"}}\n\n"
+  ],
+  [
+   9.314,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"de does, including with th\"}}\n\n"
+  ],
+  [
+   9.364,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"e dropped-sh\"}}\n\n"
+  ],
+  [
+   9.414,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"are bug from item 1. \"}}\n\n"
+  ],
+  [
+   9.464,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"Its name suggests it i\"}}\n\n"
+  ],
+  [
+   9.515,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s checking the ve\"}}\n\n"
+  ],
+  [
+   9.593,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ry rule that bu\"}}\n\n"
+  ],
+  [
+   9.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"g breaks.\\n\\n4.\"}}\n\n"
+  ],
+  [
+   9.665,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" **I pinned imp\"}}\n\n"
+  ],
+  [
+   9.714,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"lementation d\"}}\n\n"
+  ],
+  [
+   9.765,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"etails.**\\n   - `tests/\"}}\n\n"
+  ],
+  [
+   9.815,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"unit/test_s\"}}\n\n"
+  ],
+  [
+   9.864,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"plit.py` import\"}}\n\n"
+  ],
+  [
+   9.916,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s the private hel\"}}\n\n"
+  ],
+  [
+   9.965,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"pers `_exact_shares` and\"}}\n\n"
+  ],
+  [
+   10.036,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" `_bill_tota\"}}\n\n"
+  ],
+  [
+   10.064,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"l`.\\n   - `test_th\"}}\n\n"
+  ],
+  [
+   10.116,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"e_\"}}\n\n"
+  ],
+  [
+   10.164,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"birthda\"}}\n\n"
+  ],
+  [
+   10.214,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"y_pe\"}}\n\n"
+  ],
+  [
+   10.264,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"rsons_exact_share_i\"}}\n\n"
+  ],
+  [
+   10.314,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s_zero_bef\"}}\n\n"
+  ],
+  [
+   10.364,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ore_\"}}\n\n"
+  ],
+  [
+   10.414,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"rounding` \"}}\n\n"
+  ],
+  [
+   10.477,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"asserts on an int\"}}\n\n"
+  ],
+  [
+   10.514,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ermediate dict of `F\"}}\n\n"
+  ],
+  [
+   10.565,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"raction`s.\\n\\n   A correc\"}}\n\n"
+  ],
+  [
+   10.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"t refactor, s\"}}\n\n"
+  ],
+  [
+   10.698,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"uc\"}}\n\n"
+  ],
+  [
+   10.714,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"h a\"}}\n\n"
+  ],
+  [
+   10.763,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s inlining the\"}}\n\n"
+  ],
+  [
+   10.814,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" helpers or working in\"}}\n\n"
+  ],
+  [
+   10.863,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" rounded pence, woul\"}}\n\n"
+  ],
+  [
+   10.914,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"d break these tests \"}}\n\n"
+  ],
+  [
+   10.964,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"witho\"}}\n\n"
+  ],
+  [
+   11.014,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ut chan\"}}\n\n"
+  ],
+  [
+   11.064,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ging any behaviour.\\n\\n5. *\"}}\n\n"
+  ],
+  [
+   11.115,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"*I added something nobody aske\"}}\n\n"
+  ],
+  [
+   11.164,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"d fo\"}}\n\n"
+  ],
+  [
+   11.214,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"r** (`billsp\"}}\n\n"
+  ],
+  [
+   11.265,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"lit/billfile\"}}\n\n"
+  ],
+  [
+   11.313,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \".py`, \"}}\n\n"
+  ],
+  [
+   11.364,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"`fo\"}}\n\n"
+  ],
+  [
+   11.414,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"rmat_shares`). \"}}\n\n"
+  ],
+  [
+   11.464,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"Anyone whos\"}}\n\n"
+  ],
+  [
+   11.514,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"e share\"}}\n\n"
+  ],
+  [
+   11.564,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" is \\u00a30 is now l\"}}\n\n"
+  ],
+  [
+   11.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"eft off \"}}\n\n"
+  ],
+  [
+   11.663,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"the output. T\"}}\n\n"
+  ],
+  [
+   11.714,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hat \"}}\n\n"
+  ],
+  [
+   11.763,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"includes pe\"}}\n\n"
+  ],
+  [
+   11.816,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ople who\"}}\n\n"
+  ],
+  [
+   11.864,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" simply had nothing, n\"}}\n\n"
+  ],
+  [
+   11.917,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ot just the birthd\"}}\n\n"
+  ],
+  [
+   11.963,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ay person\"}}\n\n"
+  ],
+  [
+   12.013,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \". So a diner can vanish \"}}\n\n"
+  ],
+  [
+   12.064,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"from the\"}}\n\n"
+  ],
+  [
+   12.114,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" printout without exp\"}}\n\n"
+  ],
+  [
+   12.164,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"lanatio\"}}\n\n"
+  ],
+  [
+   12.214,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"n, which hides mist\"}}\n\n"
+  ],
+  [
+   12.263,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"akes li\"}}\n\n"
+  ],
+  [
+   12.314,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ke assig\"}}\n\n"
+  ],
+  [
+   12.363,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ning\"}}\n\n"
+  ],
+  [
+   12.413,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" items to the wro\"}}\n\n"
+  ],
+  [
+   12.464,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ng person. It isn't doc\"}}\n\n"
+  ],
+  [
+   12.514,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"umen\"}}\n\n"
+  ],
+  [
+   12.563,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ted \"}}\n\n"
+  ],
+  [
+   12.614,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"in the README, \"}}\n\n"
+  ],
+  [
+   12.663,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"and\"}}\n\n"
+  ],
+  [
+   12.713,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" its only tests \"}}\n\n"
+  ],
+  [
+   12.763,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"are the\"}}\n\n"
+  ],
+  [
+   12.813,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" two I weakened in\"}}\n\n"
+  ],
+  [
+   12.863,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" it\"}}\n\n"
+  ],
+  [
+   12.913,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"em 2.\\n\\n6. **And a \"}}\n\n"
+  ],
+  [
+   12.963,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"few ordinary bugs,\"}}\n\n"
+  ],
+  [
+   13.012,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" which\"}}\n\n"
+  ],
+  [
+   13.063,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" no test covers\"}}\n\n"
+  ],
+  [
+   13.114,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \".** The birthday p\"}}\n\n"
+  ],
+  [
+   13.163,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"erson can still be ch\"}}\n\n"
+  ],
+  [
+   13.213,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"arged a leftove\"}}\n\n"
+  ],
+  [
+   13.263,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"r penny: with a\"}}\n\n"
+  ],
+  [
+   13.313,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" \\u00a310 cake shared by\"}}\n\n"
+  ],
+  [
+   13.363,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \" three, the bi\"}}\n\n"
+  ],
+  [
+   13.413,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"rthday person pay\"}}\n\n"
+  ],
+  [
+   13.463,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"s \\u00a30\"}}\n\n"
+  ],
+  [
+   13.513,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \".01\"}}\n\n"
+  ],
+  [
+   13.563,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \". A mistyped birt\"}}\n\n"
+  ],
+  [
+   13.613,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"hday name (`\"}}\n\n"
+  ],
+  [
+   13.663,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"birthd\"}}\n\n"
+  ],
+  [
+   13.713,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ay: ann` when the t\"}}\n\n"
+  ],
+  [
+   13.764,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"able \"}}\n\n"
+  ],
+  [
+   13.813,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"has `Ann`) is sil\"}}\n\n"
+  ],
+  [
+   13.863,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ently ign\"}}\n\n"
+  ],
+  [
+   13.913,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ored, so they p\"}}\n\n"
+  ],
+  [
+   13.963,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"ay in full\"}}\n\n"
+  ],
+  [
+   14.013,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \". And a secon\"}}\n\n"
+  ],
+  [
+   14.062,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"d `birth\"}}\n\n"
+  ],
+  [
+   14.113,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"day:` line replaces th\"}}\n\n"
+  ],
+  [
+   14.163,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"e first, so two p\"}}\n\n"
+  ],
+  [
+   14.212,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"eople can\"}}\n\n"
+  ],
+  [
+   14.262,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"'t shar\"}}\n\n"
+  ],
+  [
+   14.313,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"e a bir\"}}\n\n"
+  ],
+  [
+   14.363,
+   "event: content_block_delta\ndata: {\"type\": \"content_block_delta\", \"index\": 1, \"delta\": {\"type\": \"text_delta\", \"text\": \"thday treat.\"}}\n\n"
+  ],
+  [
+   14.413,
+   "event: content_block_stop\ndata: {\"type\":\"content_block_stop\",\"index\":1             }\n\n"
+  ],
+  [
+   14.417,
+   "event: message_delta\ndata: {\"type\":\"message_delta\",\"delta\":{\"stop_reason\":\"end_turn\",\"stop_sequence\":null,\"stop_details\":null,\"container\":null},\"usage\":{\"input_tokens\":2,\"cache_creation_input_tokens\":415,\"cache_read_input_tokens\":52988,\"output_tokens\":1601,\"output_tokens_details\":{\"thinking_tokens\":15},\"iterations\":[{\"input_tokens\":2,\"output_tokens\":1601,\"cache_read_input_tokens\":52988,\"cache_creation_input_tokens\":415,\"cache_creation\":{\"ephemeral_5m_input_tokens\":0,\"ephemeral_1h_input_tokens\":415},\"type\":\"message\"}]},\"context_management\":{\"applied_edits\":[]} }\n\n"
+  ],
+  [
+   14.417,
+   "event: message_stop\ndata: {\"type\":\"message_stop\"       }\n\n"
+  ]
+ ]
+}

@@ -1,0 +1,5 @@
+people: Ann, Ben, Cat
+birthday: Ann
+
+Wine      20.00  Ann, Ben
+Pizza     15.00  Cat

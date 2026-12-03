@@ -1,0 +1,6 @@
+people: Ann, Ben, Cat
+service: 12.5%
+
+Pizza     12.50  Ann
+Wine      24.00  Ann, Ben
+Nachos     9.00  everyone
