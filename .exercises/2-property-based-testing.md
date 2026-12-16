@@ -1,6 +1,6 @@
 # Property-based testing
 
-Placeholder text: Kay will write the real instructions.
+Placeholder: the real instructions are still to be written.
 
 Ask Claude to suggest properties of the booking system, then try one:
 

@@ -1,6 +1,6 @@
 # Mutation testing
 
-Placeholder text: Kay will write the real instructions.
+Placeholder: the real instructions are still to be written.
 
 Run the mutation tester on the room booking code:
 
