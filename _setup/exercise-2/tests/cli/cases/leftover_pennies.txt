@@ -1,3 +1,0 @@
-people: Ann, Ben, Cat
-
-Cake     10.00  everyone

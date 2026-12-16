@@ -1,4 +1,0 @@
-people: Ann, Ben
-service: 12.5%
-
-Burger   14.00  Ann
